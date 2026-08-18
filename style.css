@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #182c21;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  max-width: 1600px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 50px;
+}
+
+.card {
+    border: 5px solid #389260;
+    border-radius: 20px;
+    width: 500px;
+    height: 350px;
+    overflow: hidden;
+    
+}
+
+.image-box_1 {
+    background: url(./Assets/Colors@1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+}
+
+.image-box_2 {
+    background: url(./Assets/Mountains@1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+}
+
+.image-box_3 {
+    background: url(./Assets/Nature@1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+}
+
+  @media (min-device-pixel-ratio: 2),
+ (-webkit-min-device-pixel-ratio: 2),
+  (min-resolution: 192dpi),
+   (min-resolution: 2dppx) {
+    .image-box_1 {
+    background: url(./Assets/Colors@2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    }
+
+    .image-box_2 {
+    background: url(./Assets/Mountains@2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    }
+
+    .image-box_3 {
+    background: url(./Assets/Nature@2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    }
+   }
